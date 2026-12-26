@@ -68,5 +68,5 @@ Webサービス・管理画面の開発、LINE・AI連携、既存サービス�
 千葉県船橋市を拠点に、個人事業主 **shingokumon** として活動しています。  
 **業務委託・フルリモート。2026年10〜12月は週2〜3日、2027年1月〜週5日。**
 
-**[お問い合わせはこちら](https://www.shingokumon.com/contact)**  
+**[お問い合わせはこちら](https://www.shingokumon.com/contact)** · **[Slackでの問い合わせはこちら](https://www.shingokumon.com/contact#slack)**（Slackのアカウントは不要です。お返事はメールでお送りします）  
 目的・現在の課題・希望時期・予算感をお知らせください。
